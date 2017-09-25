@@ -2,25 +2,21 @@
 
 ## Table of contents : 
 
+- [nOS_Alarm](#nos_alarm)
+- [nOS_Barrier](#nos_barrier)
+- [nOS_Event](#nos_event)
+- [nOS_Flag](#nos_flag)
+- [nOS_List](#nos_list)
+- [nOS_Mem](#nos_mem)
+- [nOS_Mutex](#nos_mutex)
+- [nOS_Queue](#nos_queue)
+- [nOS_Sched](#nos_sched)
+- [nOS_Sem](#nos_sem)
+- [nOS_Signal](#nos_signal)
+- [nOS_Thread](#nos_thread)
+- [nOS_Time](#nos_time)
+- [nOS_Timer](#nos_timer)
 
-- [nOS Modules :](#nos-modules-)
-    - [nOS_Alarm](#nos_alarm)
-    - [nOS_Barrier](#nos_barrier)
-    - [nOS_Event](#nos_event)
-    - [nOS_Flag](#nos_flag)
-    - [nOS_List](#nos_list)
-    - [nOS_Mem](#nos_mem)
-    - [nOS_Mutex](#nos_mutex)
-    - [nOS_Queue](#nos_queue)
-    - [nOS_Sched](#nos_sched)
-    - [nOS_Sem](#nos_sem)
-    - [nOS_Signal](#nos_signal)
-    - [nOS_Thread](#nos_thread)
-    - [nOS_Time](#nos_time)
-    - [nOS_Timer](#nos_timer)
-
-
-## nOS Modules :
 ### [nOS_Alarm](./nos_alarm)
 ```c
 void        nOS_InitAlarm       (void);
