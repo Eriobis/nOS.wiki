@@ -1,10 +1,8 @@
 # nOS_Sched
 
-[[Home|Home]]
-
 ## nOS_Init
 
-## Definition
+#### Definition
 
 ```c
 nOS_Error nOS_Init (void);
@@ -44,7 +42,7 @@ void main(void)
 
 ## nOS_Start
 
-## Definition
+#### Definition
 
 ```c
 nOS_Error nOS_Start (void);
@@ -83,7 +81,7 @@ void main(void)
 
 ## nOS_Schedule
 
-## Definition
+#### Definition
 
 ```c
 nOS_Error nOS_Schedule (void);
@@ -122,7 +120,7 @@ void main(void)
 
 ## nOS_Yield
 
-## Definition
+### Definition
 
 ```c
 nOS_Error nOS_Yeld (void);
@@ -162,7 +160,7 @@ void thread1(void)
 
 ## nOS_Tick
 
-## Definition
+### Definition
 
 ```c
 nOS_Error nOS_Tick (void);
@@ -197,7 +195,7 @@ NOS_ISR(SysTick_Handler)
 
 ## nOS_GetTickCount
 
-## Definition
+### Definition
 
 ```c
 nOS_Error nOS_GetTickCount (void);
@@ -235,7 +233,7 @@ void main(void)
 
 ## nOS_MsToTicks
 
-## Definition
+### Definition
 
 ```c
 nOS_Error nOS_MsToTicks (void);
@@ -269,7 +267,7 @@ void main(void)
 
 ## nOS_Sleep
 
-## Definition
+### Definition
 
 ```c
 nOS_Error nOS_Sleep (void);
@@ -310,7 +308,7 @@ void thread1(void)
 
 ## nOS_SleepMs
 
-## Definition
+### Definition
 
 ```c
 nOS_Error nOS_SleepMs (void);
@@ -352,7 +350,7 @@ void thread1(void)
 
 ## nOS_SleepUntil
 
-## Definition
+### Definition
 
 ```c
 nOS_Error nOS_SleepUntil (void);
